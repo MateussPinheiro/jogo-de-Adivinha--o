@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhe o Número</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Jogo de Advinhação</h1>
+
+    <p>Este jogo consiste em você receber um número aleatório de <strong>1 a 100</strong> do qual você não sabe qual é, e então terá que tentar advinhar que número é este. O computador dará algumas dicas para você descobrir. Ao longo do jogo você tem 10 tentativas para tentar descobrir. Boa sorte!</p>
+    
+    
+    <input type="number" id="palpite" min="1" max="100">
+    <button onclick="chutar()"><strong>Chutar</strong></button>
+    
+
+    <p id="mensagem"></p>
+    <p>Tentativas restantes: <span id="restantes">10</span></p>
+
+ 
+
+    
+
+
+
+</body>
+</html>
